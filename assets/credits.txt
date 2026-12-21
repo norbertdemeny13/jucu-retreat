@@ -1,0 +1,22 @@
+Field recordings
+
+meadow.mp3
+“Meadow.wav” by PuzzleAudio, recorded with Rode NT3 and Zoom H6.
+https://freesound.org/people/PuzzleAudio/sounds/440807/
+
+lake.mp3
+“Gentle lapping lake water waves cottage 24 96 180721.wav” by TRP, recorded in Ontario, Canada.
+https://freesound.org/people/TRP/sounds/573163/
+
+Both recordings are dedicated to the public domain under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Edited for the Jucu Retreat tour with equalization, level adjustments, seamless loop crossfades and MP3 encoding.
+
+steps.mp3
+Kenney Impact Sounds, CC0 1.0, edited and layered for five walking surfaces.
+https://cc0-sounds.exi.software/collection/kenney_impactsounds/
+
+The cabin geometry and walking system adapt Jucu Retreat by norbertdemeny13.
+https://github.com/norbertdemeny13/jucu-retreat
+Three.js, fonts and texture credits are included in the repository.
